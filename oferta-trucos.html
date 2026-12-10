@@ -79,12 +79,14 @@ main section:last-of-type{padding-bottom:8px}
   </div>
 </header>
 <main class="wrap">
+<p class="sent" id="enviado" hidden>Tu PDF gratis ya va camino de tu correo, el mismo que acabas de escribir.</p>
 <section aria-labelledby="que">
   <h2 id="que" class="chalk">¿Has pensado 0,10?</h2>
   <p>Entonces te la acaba de colar.</p>
   <p>Y lo peor: ni has dudado.</p>
   <p>No es que no sepas restar. Es que la primera respuesta llega con cara de ser la buena.</p>
-  <p>Con una pelota da igual. Con una compra, una discusión o un «me da tiempo», no tanto.</p>
+  <p>Con una pelota da igual. Con esa misma prisa pagas de más por una «oferta», mandas un mensaje al chat equivocado o sales con un «me da tiempo» y pierdes la cita.</p>
+  <p class="fine">Los trucos no evitan descuidos: sirven para verlos.</p>
   <p><b>50 trucos para ver tu cerebro trabajar</b>: pruebas, te ves caer y lees por qué pasa.</p>
   <p>Luego se lo haces a alguien en la mesa y ves cómo cae otro cerebro. ESA es la parte buena.</p>
   <h3>Lo que quizá estás pensando</h3>
@@ -95,16 +97,16 @@ main section:last-of-type{padding-bottom:8px}
 <a class="btn" href="https://pay.hotmart.com/E108865520A">Sí, añade mis 50 trucos</a>
 <p class="hint">El pago se hace en Hotmart. Es un PDF.</p>
 <a class="skip" href="thanks.html">No gracias, me quedo sin saber cuánto cuesta la pelota</a>
-  <div class="note">Son juegos de observación. No son un test ni un diagnóstico, y no prometen cambiar tu inteligencia ni tu salud.</div>
+  <div class="note">Son prácticas de observación. No son un test ni un diagnóstico, y no prometen cambiar tu inteligencia ni tu salud.</div>
 </section>
 </main>
 <script>
 (function () {
   var GIFTS = {"TEST": ["El test te da un número. ¿Y mañana qué?", "No gracias, que mi cerebro siga jugando sin marcador"], "TRAMPAS": ["En el papel tienes una regla. En tu día, no.", "No gracias, que me la siga colando cuando no hay regla"], "OLVIDO": ["Saber por qué olvidas no te hace recordar a qué ibas.", "No gracias, prefiero seguir entrando en la cocina sin saber a qué"], "PIZARRA": ["En la pizarra se ve claro. A las once de la noche, no.", "No gracias, que mi cerebro siga mandando solo"], "RETO": ["Siete días son para mirar. Treinta, para pillarlo.", "No gracias, me quedo sin saber qué pasa después del día 7"]};
-  var ASKED = {"TEST": "tu test", "TRAMPAS": "tus trampas", "OLVIDO": "tu PDF", "PIZARRA": "tu pizarra", "RETO": "tu reto de 7 días"};
   var g = new URLSearchParams(location.search).get("guia");
   if (!g || !GIFTS.hasOwnProperty(g)) return;
   document.querySelectorAll("a.skip").forEach(function (a) { a.href = "thanks.html?guia=" + g; });
+  document.getElementById("enviado").hidden = false;
 })();
 </script>
 <footer>
