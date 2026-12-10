@@ -58,11 +58,12 @@ details p{margin:8px 0 2px}
 .addon{border:3px dashed var(--ink);background:#FFF1BF;border-radius:18px;padding:20px 18px;margin-top:16px}
 .addon h2{font-size:22px}
 .addon .tag{display:inline-block;background:var(--ink);color:var(--yellow);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:700;margin:0 0 10px}
+.banner{background:var(--board-top);padding:12px 14px 0}
+.banner p{max-width:612px;margin:0 auto;background:#DDF3F4;color:var(--ink);border:2px solid var(--cyan);border-radius:14px;padding:11px 14px;font-weight:700;font-size:16px;line-height:1.4;text-align:center}
 footer{margin-top:44px;background:var(--board-bottom);color:var(--grey);padding:28px 0 36px;font-size:14px}
 footer a{color:var(--cyan)}
 footer .draft{color:var(--yellow);font-weight:700;letter-spacing:.06em}
 
-.sent{background:#DDF3F4;border-radius:12px;padding:12px 14px;font-weight:700;text-align:center;margin:18px 0 0}
 .price{text-align:center;font-weight:700;font-size:20px;margin:18px 0 0}
 .price + .btn{margin-top:8px}
 .skip{display:block;text-align:center;margin:20px auto 0;padding:10px 8px;font-size:16px;color:var(--muted);text-decoration:underline}
@@ -70,22 +71,22 @@ main section:last-of-type{padding-bottom:8px}
 </style>
 </head>
 <body>
+<div class="banner" id="paso" hidden><p>Paso 3 de 3 · Tu guía ya casi está. Una última cosa.</p></div>
 <header class="hero">
   <div class="wrap">
     <p class="brand chalk">Pizarra Mental</p>
-    <p class="kicker">Una última cosa</p>
+    <p class="kicker">Para la mesa</p>
     <h1 class="chalk" id="titulo">Un bate y una pelota cuestan 1,10.</h1>
     <p class="sub">El bate cuesta 1 más que la pelota. ¿Cuánto cuesta la pelota? Contesta rápido.</p>
   </div>
 </header>
 <main class="wrap">
-<p class="sent" id="enviado" hidden>Tu PDF gratis ya va camino de tu correo, el mismo que acabas de escribir.</p>
 <section aria-labelledby="que">
   <h2 id="que" class="chalk">¿Has pensado 0,10?</h2>
   <p>Entonces te la acaba de colar.</p>
   <p>Y lo peor: ni has dudado.</p>
   <p>No es que no sepas restar. Es que la primera respuesta llega con cara de ser la buena.</p>
-  <p>Con una pelota da igual. Con esa misma prisa pagas de más por una «oferta», mandas un mensaje al chat equivocado o sales con un «me da tiempo» y pierdes la cita.</p>
+  <p>Con una pelota da igual. Con esa misma prisa das por hecho que apagaste el fuego, que otro recoge al niño a las 6 o que lo del jefe ya está enviado.</p>
   <p class="fine">Los trucos no evitan descuidos: sirven para verlos.</p>
   <p><b>50 trucos para ver tu cerebro trabajar</b>: pruebas, te ves caer y lees por qué pasa.</p>
   <p>Luego se lo haces a alguien en la mesa y ves cómo cae otro cerebro. ESA es la parte buena.</p>
@@ -106,7 +107,7 @@ main section:last-of-type{padding-bottom:8px}
   var g = new URLSearchParams(location.search).get("guia");
   if (!g || !GIFTS.hasOwnProperty(g)) return;
   document.querySelectorAll("a.skip").forEach(function (a) { a.href = "thanks.html?guia=" + g; });
-  document.getElementById("enviado").hidden = false;
+  document.getElementById("paso").hidden = false;
 })();
 </script>
 <footer>
