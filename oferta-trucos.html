@@ -103,7 +103,7 @@ main section:last-of-type{padding-bottom:8px}
 </main>
 <script>
 (function () {
-  var GIFTS = {"TEST": ["El test te da un número. ¿Y mañana qué?", "No gracias, que mi cerebro siga jugando sin marcador"], "TRAMPAS": ["En el papel tienes una regla. En tu día, no.", "No gracias, que me la siga colando cuando no hay regla"], "OLVIDO": ["Saber por qué olvidas no te hace recordar a qué ibas.", "No gracias, prefiero seguir entrando en la cocina sin saber a qué"], "PIZARRA": ["En la pizarra se ve claro. A las once de la noche, no.", "No gracias, que mi cerebro siga mandando solo"], "RETO": ["Siete días son para mirar. Treinta, para pillarlo.", "No gracias, me quedo sin saber qué pasa después del día 7"]};
+  var GIFTS = {"TEST": ["El test te da un número. ¿Y mañana qué?", "No gracias, que mi cerebro siga a su aire sin marcador"], "TRAMPAS": ["En el papel tienes una regla. En tu día, no.", "No gracias, que me la siga colando cuando no hay regla"], "OLVIDO": ["Saber por qué olvidas no te hace recordar a qué ibas.", "No gracias, prefiero seguir entrando en la cocina sin saber a qué"], "PIZARRA": ["En la pizarra se ve claro. A las once de la noche, no.", "No gracias, que mi cerebro siga mandando solo"], "RETO": ["Siete días son para mirar. Treinta, para pillarlo.", "No gracias, me quedo sin saber qué pasa después del día 7"]};
   var g = new URLSearchParams(location.search).get("guia");
   if (!g || !GIFTS.hasOwnProperty(g)) return;
   document.querySelectorAll("a.skip").forEach(function (a) { a.href = "thanks.html?guia=" + g; });
