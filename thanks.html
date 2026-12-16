@@ -77,22 +77,24 @@ footer .draft{color:var(--yellow);font-weight:700;letter-spacing:.06em}
 </header>
 <main class="wrap">
 <section aria-labelledby="ahora">
-  <h2 id="ahora" class="chalk">Qué hacer ahora</h2>
+  <h2 id="ahora" class="chalk">Si pediste una guía gratis</h2>
   <ol class="steps">
     <li>Cuando te llegue el mensaje de <b>Pizarra Mental</b>, ábrelo. Si no lo ves, mira en promociones o en spam.</li>
-    <li>Contéstalo con una sola palabra, <b>LISTO</b>. Así me aseguro de que te llego.</li>
+    <li>Contéstalo con una sola palabra, <b>LISTO</b>. Así nos aseguramos de que te llegó.</li>
     <li>Descarga el PDF y, si puedes, imprímelo: está pensado para escribir en él.</li>
     <li>Si en unos minutos no llega, escríbenos a <a href="mailto:pizarramental@nacremedia.com">pizarramental@nacremedia.com</a> y lo revisamos.</li>
   </ol>
-  <p class="fine">Si compraste algo, Hotmart se encarga del pago y de la entrega.</p>
 </section>
 <section aria-labelledby="reto">
 <div class="offer">
-  <h2 id="reto" class="chalk">Si dijiste que no hace un momento</h2>
+  <h2 id="reto" class="chalk">¿Quieres seguir?</h2>
+  <div id="dijiste" hidden>
   <p>La puerta sigue abierta. Y tu cerebro prefiere que no la cruces.</p>
   <p>Fíjate en lo que acaba de pasar.</p>
   <p>Has visto la oferta. Algo dentro ha dicho «ahora no, ya lo miraré». Y has seguido bajando.</p>
   <p>Esa voz es la misma que cada lunes dice «esta semana sí».</p>
+  </div>
+  <p id="neutro">Cada lunes tu cerebro dice «esta semana sí».</p>
   <p>Y el jueves, todo sigue igual.</p>
   <p>No te falta fuerza de voluntad. Te falta verlo venir.</p>
   <p>Parece poca cosa. Hasta que es:</p>
@@ -111,7 +113,7 @@ footer .draft{color:var(--yellow);font-weight:700;letter-spacing:.06em}
 
   <p class="what"><b>19 USD · un solo pago</b></p>
 <a class="btn" href="https://pay.hotmart.com/G108863711W">Sí, quiero mi reto de 30 días</a>
-<p class="hint">El pago se hace en Hotmart. Es un PDF para imprimir o rellenar.</p>
+<p class="hint">El pago se hace en Hotmart. Es un PDF para imprimir y escribir a mano.</p>
   <div class="note">Es una práctica de observación personal. No es terapia ni un diagnóstico, y no promete cambiar tu inteligencia ni tratar ningún problema de salud.</div>
 </div>
 </section>
@@ -137,6 +139,10 @@ footer .draft{color:var(--yellow);font-weight:700;letter-spacing:.06em}
   if (!g || !names.hasOwnProperty(g)) return;
   document.getElementById("titulo").textContent = "Ya pediste " + names[g];
   document.getElementById("paso").hidden = false;
+  document.getElementById("ahora").textContent = "Qué hacer ahora";
+  document.getElementById("reto").textContent = "Si dijiste que no hace un momento";
+  document.getElementById("dijiste").hidden = false;
+  document.getElementById("neutro").hidden = true;
 })();
 </script>
 <footer>

@@ -74,7 +74,7 @@ main section:last-of-type{padding-bottom:8px}
 <header class="hero">
   <div class="wrap">
     <p class="brand chalk">Pizarra Mental</p>
-    <p class="kicker">Compra hecha</p>
+    <p class="kicker" id="kicker">Compra hecha</p>
     <h1 class="chalk" id="titulo">Gracias por tu compra</h1>
     <p class="sub">Ahora toca pillarlo.</p>
   </div>
@@ -83,10 +83,10 @@ main section:last-of-type{padding-bottom:8px}
 <section aria-labelledby="ahora">
   <h2 id="ahora" class="chalk">Qué hacer ahora</h2>
   <ol class="steps">
-    <li>En unos minutos te llega el correo de compra de Hotmart, al correo que usaste al pagar. Trae el enlace para descargar tu PDF.</li>
+    <li>En unos minutos te llega un correo con el enlace para descargar tu PDF, al correo que usaste al pagar.</li>
     <li>Si no lo ves, mira en promociones o en spam.</li>
-    <li>Descárgalo. Puedes imprimirlo o rellenarlo.</li>
-    <li>Si es el reto, haz el día 1 hoy: son 5 minutos.</li>
+    <li>Descárgalo. Puedes imprimirlo y escribir a mano.</li>
+    <li id="empieza">Si es el reto, haz el día 1 hoy: son 5 minutos. Si son los 50 trucos, ábrelos por cualquier página y prueba uno.</li>
   </ol>
   <p>Si no llega nada, escríbenos a <a href="mailto:pizarramental@nacremedia.com">pizarramental@nacremedia.com</a> y lo revisamos.</p>
 </section>
@@ -95,12 +95,26 @@ main section:last-of-type{padding-bottom:8px}
   <p>¿Llegaste desde una guía gratis? Va aparte, al correo que escribiste al pedirla.</p>
   <ol class="steps">
     <li>Abre el mensaje de <b>Pizarra Mental</b>. Si no lo ves, mira en promociones o en spam.</li>
-    <li>Contéstalo con una sola palabra, <b>LISTO</b>. Así me aseguro de que te llego.</li>
+    <li>Contéstalo con una sola palabra, <b>LISTO</b>. Así nos aseguramos de que te llegó.</li>
     <li>Descarga el PDF y, si puedes, imprímelo: está pensado para escribir en él.</li>
   </ol>
 </section>
+<section aria-labelledby="mesa" id="otro">
+  <h2 id="mesa" class="chalk">Para la mesa</h2>
+  <p>Un bate y una pelota cuestan 1,10. El bate cuesta 1 más que la pelota. ¿Cuánto cuesta la pelota?</p>
+  <p>Si has pensado 0,10, tu cerebro te la acaba de colar. <b>50 trucos para ver tu cerebro trabajar</b>: pruebas, te ves caer y lees por qué pasa.</p>
+  <p class="price">9 USD · un solo pago</p>
+  <a class="btn" href="https://pay.hotmart.com/E108865520A">Sí, quiero mis 50 trucos</a>
+  <p class="hint">Si ya los tienes, ignora esto.</p>
+</section>
 </main>
-
+<script>
+(function () {
+  if (new URLSearchParams(location.search).get("compra") !== "trucos") return;
+  document.getElementById("otro").hidden = true;
+  document.getElementById("empieza").textContent = "Ábrelo por cualquier página y prueba uno. Luego se lo haces a alguien en la mesa.";
+})();
+</script>
 <footer>
   <div class="wrap">
     <p><b>Pizarra Mental</b> · Pizarra Mental (Nacre Media) · 8400 NW 25th St, BM-123403, Doral, FL 33198, EE. UU. · <a href="mailto:pizarramental@nacremedia.com">pizarramental@nacremedia.com</a></p>

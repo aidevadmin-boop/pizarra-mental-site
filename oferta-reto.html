@@ -71,11 +71,11 @@ main section:last-of-type{padding-bottom:8px}
 </style>
 <link rel="canonical" href="https://pizarra.nacremedia.com/oferta-reto.html"><meta name="description" content="Cinco minutos al día y un marcador: punto para ti o punto para tu cerebro. Una práctica de observación de 30 días."><meta property="og:title" content="Tu reto de 30 días · Pizarra Mental"><meta property="og:description" content="Cinco minutos al día y un marcador: punto para ti o punto para tu cerebro. Una práctica de observación de 30 días."><meta property="og:url" content="https://pizarra.nacremedia.com/oferta-reto.html"><meta property="og:type" content="website"><meta property="og:image" content="https://pizarra.nacremedia.com/og/reto-30-dias.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="es_LA"><meta property="og:site_name" content="Pizarra Mental"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Tu reto de 30 días · Pizarra Mental"><meta name="twitter:description" content="Cinco minutos al día y un marcador: punto para ti o punto para tu cerebro. Una práctica de observación de 30 días."><meta name="twitter:image" content="https://pizarra.nacremedia.com/og/reto-30-dias.jpg"><script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','1825369568544119');fbq('track','PageView');fbq('track','ViewContent',{content_name:'Reto Pilla a tu Cerebro: 30 días'});document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="pay.hotmart.com"]');if(a)fbq('track','InitiateCheckout')},true);</script><noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1825369568544119&ev=PageView&noscript=1" alt=""></noscript></head>
 <body>
-<div class="banner" id="paso" hidden><p>Paso 2 de 3 · Estamos preparando tu guía gratis. Mientras, mira esto (1&nbsp;minuto).</p></div>
+<div class="banner" id="paso" hidden><p>Paso 2 de 3 · Estamos preparando tu guía gratis. Mientras, mira esto.</p></div>
 <header class="hero">
   <div class="wrap">
     <p class="brand chalk">Pizarra Mental</p>
-    <p class="kicker">Una cosa antes de irte</p>
+    <p class="kicker" id="kicker">Reto de 30 días</p>
     <h1 class="chalk" id="titulo">Tu cerebro cree que lo sabe todo. Tienes 30 días para pillarlo.</h1>
     <p class="sub">Saber que tu cerebro hace trucos no es lo mismo que pillarlo en uno.</p>
   </div>
@@ -105,7 +105,7 @@ main section:last-of-type{padding-bottom:8px}
   <p><b>No es para ti si</b> buscas terapia, un diagnóstico o resultados asegurados.</p>
   <p class="price">19 USD · un solo pago</p>
 <a class="btn" href="https://pay.hotmart.com/G108863711W">Sí, quiero empezar el reto</a>
-<p class="hint">El pago se hace en Hotmart. Es un PDF para imprimir o rellenar.</p>
+<p class="hint">El pago se hace en Hotmart. Es un PDF para imprimir y escribir a mano.</p>
 <a class="skip" href="oferta-trucos.html" style="display:none">No gracias, que mi cerebro siga ganando sin que nadie lo cuente</a>
   <div class="note">Es una práctica de observación personal. No es terapia ni un diagnóstico, y no promete cambiar tu inteligencia ni tratar ningún problema de salud.</div>
 </section>
@@ -117,6 +117,7 @@ main section:last-of-type{padding-bottom:8px}
   if (!g || !GIFTS.hasOwnProperty(g)) return;
   document.querySelectorAll("a.skip").forEach(function (a) { a.href = "oferta-trucos.html?guia=" + g; a.style.display = "block"; });
   document.getElementById("paso").hidden = false;
+  document.getElementById("kicker").textContent = "Una cosa antes de irte";
   document.getElementById("titulo").textContent = GIFTS[g][0];
   document.querySelectorAll("a.skip").forEach(function (a) { a.textContent = GIFTS[g][1]; });
 })();
