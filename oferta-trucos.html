@@ -97,7 +97,7 @@ main section:last-of-type{padding-bottom:8px}
   <p class="price">9 USD · un solo pago</p>
 <a class="btn" href="https://pay.hotmart.com/E108865520A">Sí, añade mis 50 trucos</a>
 <p class="hint">El pago se hace en Hotmart. Es un PDF.</p>
-<a class="skip" href="thanks.html">No gracias, me quedo sin saber cuánto cuesta la pelota</a>
+<a class="skip" href="thanks.html" style="display:none">No gracias, me quedo sin saber cuánto cuesta la pelota</a>
   <div class="note">Son prácticas de observación. No son un test ni un diagnóstico, y no prometen cambiar tu inteligencia ni tu salud.</div>
 </section>
 </main>
@@ -106,7 +106,7 @@ main section:last-of-type{padding-bottom:8px}
   var GIFTS = {"TEST": ["El test te da un número. ¿Y mañana qué?", "No gracias, que mi cerebro siga a su aire sin marcador"], "TRAMPAS": ["En el papel tienes una regla. En tu día, no.", "No gracias, que me la siga colando cuando no hay regla"], "OLVIDO": ["Saber por qué olvidas no te hace recordar a qué ibas.", "No gracias, prefiero seguir entrando en la cocina sin saber a qué"], "PIZARRA": ["En la pizarra se ve claro. A las once de la noche, no.", "No gracias, que mi cerebro siga mandando solo"], "RETO": ["Siete días son para mirar. Treinta, para pillarlo.", "No gracias, me quedo sin saber qué pasa después del día 7"]};
   var g = new URLSearchParams(location.search).get("guia");
   if (!g || !GIFTS.hasOwnProperty(g)) return;
-  document.querySelectorAll("a.skip").forEach(function (a) { a.href = "thanks.html?guia=" + g; });
+  document.querySelectorAll("a.skip").forEach(function (a) { a.href = "thanks.html?guia=" + g; a.style.display = "block"; });
   document.getElementById("paso").hidden = false;
 })();
 </script>

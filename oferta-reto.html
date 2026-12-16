@@ -106,7 +106,7 @@ main section:last-of-type{padding-bottom:8px}
   <p class="price">19 USD · un solo pago</p>
 <a class="btn" href="https://pay.hotmart.com/G108863711W">Sí, quiero empezar el reto</a>
 <p class="hint">El pago se hace en Hotmart. Es un PDF para imprimir o rellenar.</p>
-<a class="skip" href="oferta-trucos.html">No gracias, que mi cerebro siga ganando sin que nadie lo cuente</a>
+<a class="skip" href="oferta-trucos.html" style="display:none">No gracias, que mi cerebro siga ganando sin que nadie lo cuente</a>
   <div class="note">Es una práctica de observación personal. No es terapia ni un diagnóstico, y no promete cambiar tu inteligencia ni tratar ningún problema de salud.</div>
 </section>
 </main>
@@ -115,7 +115,7 @@ main section:last-of-type{padding-bottom:8px}
   var GIFTS = {"TEST": ["El test te da un número. ¿Y mañana qué?", "No gracias, que mi cerebro siga a su aire sin marcador"], "TRAMPAS": ["En el papel tienes una regla. En tu día, no.", "No gracias, que me la siga colando cuando no hay regla"], "OLVIDO": ["Saber por qué olvidas no te hace recordar a qué ibas.", "No gracias, prefiero seguir entrando en la cocina sin saber a qué"], "PIZARRA": ["En la pizarra se ve claro. A las once de la noche, no.", "No gracias, que mi cerebro siga mandando solo"], "RETO": ["Siete días son para mirar. Treinta, para pillarlo.", "No gracias, me quedo sin saber qué pasa después del día 7"]};
   var g = new URLSearchParams(location.search).get("guia");
   if (!g || !GIFTS.hasOwnProperty(g)) return;
-  document.querySelectorAll("a.skip").forEach(function (a) { a.href = "oferta-trucos.html?guia=" + g; });
+  document.querySelectorAll("a.skip").forEach(function (a) { a.href = "oferta-trucos.html?guia=" + g; a.style.display = "block"; });
   document.getElementById("paso").hidden = false;
   document.getElementById("titulo").textContent = GIFTS[g][0];
   document.querySelectorAll("a.skip").forEach(function (a) { a.textContent = GIFTS[g][1]; });
